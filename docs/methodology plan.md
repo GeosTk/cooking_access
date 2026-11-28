@@ -205,9 +205,18 @@ missing important non-linear structure. Permutation importance (20 repeats) rank
   collection hours, fuel spending) and matched to an intervention (e-cooking; connection plus appliance;
   efficient charcoal stoves or LPG; improved biomass stoves).
 - **EPC break-even tariff** for S1 charcoal buyers: $T^*_i = \text{charcoal}_i/(E\times30.4)$, with
-  $E \in \{0.6, 1.0, 1.5\}$ kWh/day (range from MECS cooking diaries; Leary et al., 2021). The output is the share of
-  households that would save at each tariff from MK 25 to MK 800/kWh, which does not depend on any one assumed tariff.
+  $E \in \{0.6, 1.0, 1.5\}$ kWh/day. This is an **explicit assumption**, because the IHPS does not measure EPC
+  consumption; it should be replaced with metered data from a Malawian pilot. The output is the share of households
+  that would save at each tariff from MK 25 to MK 800/kWh, which does not depend on any one assumed tariff.
   The ESCOM/MERA tariff in force is checked separately.
+
+### Step 8b. Benchmarking against recent literature
+- Recompute the IHPS estimate for the same four cities surveyed by Chiumia, Tchereni & Chamdimba (2026)
+  (district codes 107, 210, 314, 315) with a design-based CI, and compare it with their 82.8% biomass figure.
+  Explain any gap through differences in definition (main fuel vs fuel use/stacking) and sampling.
+- Compare the national solid-fuel share with the >97% reported by Chiumia et al. (2026), and set the
+  determinants found in the MNL against those reported in recent Malawian and regional studies
+  (affordability/income, availability, stacking norms).
 
 ### Step 9. Synthesis and reporting
 - A summary table of headline indicators, generated programmatically so it stays in sync with the code.
@@ -279,14 +288,28 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/cooking_access_ana
 ---
 
 ## 8. Key references
-- Filmer, D., & Pritchett, L. H. (2001). Estimating wealth effects without expenditure data—or tears. *Demography, 38*(1), 115–132.
-- Hausman, J., & McFadden, D. (1984). Specification tests for the multinomial logit model. *Econometrica, 52*(5), 1219–1240.
-- Jumbe, C. B. L., & Angelsen, A. (2011). Modeling choice of fuelwood source among rural households in Malawi: A multinomial probit analysis. *Energy Economics, 33*(5), 732–738.
-- Leary, J., Menyeh, B., Chapungu, V., & Troncoso, K. (2021). eCooking: Challenges and opportunities from a consumer behaviour perspective. *Energies, 14*(14), 4345.
-- Long, J. S., & Freese, J. (2014). *Regression models for categorical dependent variables using Stata* (3rd ed.). Stata Press.
-- Masera, O. R., Saatkamp, B. D., & Kammen, D. M. (2000). From linear fuel switching to multiple cooking strategies: A critique and alternative to the energy ladder model. *World Development, 28*(12), 2083–2103.
+All entries were checked against their DOI records (Crossref) or the publisher's page. Recent literature (2019–2027) is listed first.
+
+**Recent, Malawi-specific and regional**
+- Beach, K. E., Goel, V., Wu, Y., Entwisle, B., & Jagger, P. (2027). Do coupled population, economic, and land use dynamics explain household energy transitions in Malawi? *World Development, 209*, 107542. https://doi.org/10.1016/j.worlddev.2026.107542
+- Chiumia, A. S., Tchereni, B. H. M., Robinson, B. L., Clifford, M., Chivunga, J. N., & Chamdimba, H. B. (2026). Malawi's energy dilemma: Can alternative cooking fuels offset traditional charcoal dependence? *Environmental Research Communications, 8*(7), 075030. https://doi.org/10.1088/2515-7620/ae6042
+- Chiumia, S. A., Tchereni, B., & Chamdimba, H. B. (2026). Why rising charcoal prices fail to drive clean cooking transitions: Evidence from urban Malawi. *Frontiers in Sustainable Cities, 8*, 1850587. https://doi.org/10.3389/frsc.2026.1850587
+- Choumert-Nkolo, J., Combes Motel, P., & Le Roux, L. (2019). Stacking up the ladder: A panel data analysis of Tanzanian household energy choices. *World Development, 115*, 222–235. https://doi.org/10.1016/j.worlddev.2018.11.016
+- IEA, IRENA, UNSD, World Bank, & WHO. (2025). *Tracking SDG 7: The energy progress report 2025*. World Bank.
+- Leary, J., Menyeh, B., Chapungu, V., & Troncoso, K. (2021). eCooking: Challenges and opportunities from a consumer behaviour perspective. *Energies, 14*(14), 4345. https://doi.org/10.3390/en14144345
+- Shankar, A. V., Quinn, A. K., Dickinson, K. L., et al. (2020). Everybody stacks: Lessons from household energy case studies to inform design principles for clean energy transitions. *Energy Policy, 141*, 111468. https://doi.org/10.1016/j.enpol.2020.111468
+- Stoner, O., Lewis, J., Martínez, I. L., Gumy, S., Economou, T., & Adair-Rohani, H. (2021). Household cooking fuel estimates at global and country level for 1990 to 2030. *Nature Communications, 12*, 5793. https://doi.org/10.1038/s41467-021-26036-x
+- Mortimer, K., Ndamala, C. B., Naunje, A. W., et al. (2017). A cleaner burning biomass-fuelled cookstove intervention to prevent pneumonia in children under 5 years old in rural Malawi (the Cooking and Pneumonia Study): A cluster randomised controlled trial. *The Lancet, 389*(10065), 167–175. https://doi.org/10.1016/S0140-6736(16)32507-7
+- Jagger, P., & Perez-Heydrich, C. (2016). Land use and household energy dynamics in Malawi. *Environmental Research Letters, 11*(12), 125004. https://doi.org/10.1088/1748-9326/11/12/125004
+
+**Data sources**
 - National Statistical Office. (2026a). *The Fifth Integrated Household Panel Survey (IHPS5) 2024: Main report*. NSO.
 - National Statistical Office. (2026b). *The Fifth Integrated Household Panel Survey (IHPS) 2024: Basic information document* (Version 1). NSO.
-- O'Donnell, O., van Doorslaer, E., Wagstaff, A., & Lindelow, M. (2008). *Analyzing health equity using household survey data*. World Bank.
-- Solon, G., Haider, S. J., & Wooldridge, J. M. (2015). What are we weighting for? *Journal of Human Resources, 50*(2), 301–316.
 - World Health Organization. (2014). *WHO guidelines for indoor air quality: Household fuel combustion*. WHO.
+
+**Methods**
+- Filmer, D., & Pritchett, L. H. (2001). Estimating wealth effects without expenditure data—or tears. *Demography, 38*(1), 115–132. https://doi.org/10.1353/dem.2001.0003
+- Hausman, J., & McFadden, D. (1984). Specification tests for the multinomial logit model. *Econometrica, 52*(5), 1219–1240. https://doi.org/10.2307/1910997
+- Long, J. S., & Freese, J. (2014). *Regression models for categorical dependent variables using Stata* (3rd ed.). Stata Press.
+- O'Donnell, O., van Doorslaer, E., Wagstaff, A., & Lindelow, M. (2008). *Analyzing health equity using household survey data*. World Bank. https://doi.org/10.1596/978-0-8213-6933-3
+- Solon, G., Haider, S. J., & Wooldridge, J. M. (2015). What are we weighting for? *Journal of Human Resources, 50*(2), 301–316. https://doi.org/10.3368/jhr.50.2.301

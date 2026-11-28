@@ -28,7 +28,8 @@ of the Fifth Integrated Household Panel Survey (IHPS5, 2024), designed to inform
 - **75%** of grid-connected households cook with charcoal and only 12% with electricity. Among grid households with daily blackouts, electric cooking falls to about 1%.
 - Welfare, **renting**, urban residence and the grid drive fuel choice. Female headship has no independent effect. Fuel choice is strongly clustered by community (ICC ≈ 0.33).
 - Women and girls do **86%** of fuel-collection time, about 1 billion person-hours a year.
-- About **650,000 grid-connected households still cook with biomass**. At 1 kWh/day of EPC use, their median break-even tariff is about MK 700/kWh, so e-cooking is cheaper to run than charcoal for most of them.
+- About **650,000 grid-connected households still cook with biomass**. Assuming an EPC uses 1 kWh/day, their median break-even tariff is about MK 700/kWh. Wherever the actual tariff is lower than that, e-cooking would cost them less to run than charcoal.
+- Benchmark: in the four cities surveyed by Chiumia, Tchereni & Chamdimba (2026), the IHPS5 puts the share of households mainly cooking with biomass at about 92% (CI 86–97%). Their study reports 82.8%; the gap is mostly a difference in definitions (main fuel vs fuel stacking). All references are checked against their DOI records (see the notebook, §10).
 
 ## Reproduce
 
