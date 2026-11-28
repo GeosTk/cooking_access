@@ -1,0 +1,16 @@
+,Gathered biomass,Purchased firewood,Charcoal,Electricity/LPG
+asset_index,-5.31,0.75,4.0,0.56
+grid,-8.78,1.05,3.63,4.1
+renter,-17.23,4.24,13.2,-0.22
+head_female,-1.0,1.51,-1.68,1.16
+head_age10,1.92,0.41,-1.81,-0.52
+edu_primary,-0.38,0.86,0.07,-0.55
+edu_secondary,-3.07,0.87,3.12,-0.93
+edu_tertiary,-10.73,-0.6,9.95,1.37
+ln_hhsize,3.46,3.83,-7.06,-0.23
+dependency_ratio,-0.2,-0.65,0.31,0.54
+n_women,-0.74,-0.38,1.89,-0.78
+urban,-19.66,3.03,15.69,0.94
+north,7.47,-1.48,-6.98,1.0
+central,-5.21,6.88,-3.18,1.52
+lean_season,4.52,-1.83,-3.3,0.61
