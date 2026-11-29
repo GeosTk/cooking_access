@@ -8,6 +8,8 @@ of the Fifth Integrated Household Panel Survey (IHPS5, 2024), designed to inform
 | Path | What it is |
 |---|---|
 | `docs/Cooking_Access_Malawi_Proposal.docx` (+ `.pdf`) | Project proposal following the EDA proposal template (front page, introduction, literature, data, method, expected outcomes, references) |
+| `docs/Cooking_Access_Malawi_Proposal_IEEE.docx` (+ `.pdf`) | Proposal report in the IEEE conference template (two-column, numbered IEEE references), with a cover page carrying the course details |
+| `docs/Cooking_Access_Malawi_Proposal_Slides.pptx` (+ `.pdf`) | 10-slide proposal presentation on the clean-cooking template, following the Part B slide structure, with speaker notes |
 | `docs/methodology plan.md` | Detailed, step-by-step methodology plan: variables, estimators, assumptions and tests, limitations, ethics, timeline |
 | `notebooks/cooking_access_analysis.ipynb` | Full executed analysis (data audit → validation → RQ1–RQ4 → synthesis) |
 | `src/survey_utils.py` | Design-based estimators: linearised SEs, domain estimation, weighted quantiles, concentration index, ICC |
