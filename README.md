@@ -1,5 +1,8 @@
 # cooking_access
 
+**Household Cooking-Fuel Choice in Malawi: Determinants, Inequality, Burdens and Targeting for Clean-Cooking Access Using the 2024 Integrated Household Panel Survey**  
+Okonkwo Ebuka Godwin (eokonkwo) · Energy Data Analysis · Supervisor: Prof. Nathan Williams
+
 **Cooking energy access in Malawi: patterns, determinants, burdens and targeting.** This is an analysis
 of the Fifth Integrated Household Panel Survey (IHPS5, 2024), designed to inform a clean-cooking energy project.
 
@@ -7,13 +10,13 @@ of the Fifth Integrated Household Panel Survey (IHPS5, 2024), designed to inform
 
 | Path | What it is |
 |---|---|
-| `docs/Cooking_Access_Malawi_Proposal.docx` (+ `.pdf`) | Project proposal following the EDA proposal template (front page, introduction, literature, data, method, expected outcomes, references) |
-| `docs/Cooking_Access_Malawi_Proposal_IEEE.docx` (+ `.pdf`) | Proposal report in the IEEE conference template (two-column, numbered IEEE references), with a cover page carrying the course details |
-| `docs/Cooking_Access_Malawi_Proposal_Slides.pptx` (+ `.pdf`) | 10-slide proposal presentation on the clean-cooking template, following the Part B slide structure, with speaker notes |
-| `docs/methodology plan.md` | Detailed, step-by-step methodology plan: variables, estimators, assumptions and tests, limitations, ethics, timeline |
+| `docs/Okonkwo_eokonkwo_Final_Report.docx` (+ `.pdf`) | **Final project report** in IEEE conference format (two-column, numbered IEEE references) |
+| `docs/Okonkwo_eokonkwo_Final_Presentation.pptx` (+ `.pdf`) | **Final presentation**, 11 slides on the clean-cooking template, with speaker notes |
+| `docs/methodology plan.md` | Detailed methodology plan: variables, estimators, assumptions and tests, limitations, ethics |
 | `notebooks/cooking_access_analysis.ipynb` | Full executed analysis (data audit → validation → RQ1–RQ4 → synthesis) |
 | `src/survey_utils.py` | Design-based estimators: linearised SEs, domain estimation, weighted quantiles, concentration index, ICC |
-| `outputs/figures/`, `outputs/tables/` | Figures (PNG) and tables (CSV) produced by the notebook |
+| `outputs/figures/`, `outputs/tables/` | Figures (PNG), tables (CSV) and `key_results.json` (every number quoted in the report) produced by the notebook |
+| `docs/archive/proposal/` | Earlier proposal drafts (superseded) |
 | `data/README.md` | How to obtain the IHPS microdata (not redistributed) |
 
 ## Research questions
