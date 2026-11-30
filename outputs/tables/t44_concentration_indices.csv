@@ -1,0 +1,5 @@
+outcome,Asset index,Cash expenditure,"95% CI (asset rank, cluster bootstrap)"
+Charcoal or cleaner,0.577,0.532,"[0.53, 0.63]"
+Electricity/LPG,0.866,0.774,"[0.81, 0.91]"
+Gathered biomass,-0.196,-0.187,"[-0.24, -0.16]"
+Grid electricity,0.754,0.559,"[0.71, 0.79]"

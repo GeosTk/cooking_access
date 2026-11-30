@@ -1,0 +1,10 @@
+dimension,group,Gathered biomass,Purchased firewood,Charcoal,Electricity/LPG,n (unweighted)
+head_edu,None,81.8,6.5,11.2,0.5,1724
+head_edu,Primary (PSLC),70.6,7.6,19.0,2.8,327
+head_edu,Secondary,44.4,7.3,45.6,2.7,603
+head_edu,Tertiary,3.0,2.0,76.4,18.6,109
+head_sex,Female head,75.8,5.6,17.7,0.9,759
+head_sex,Male head,68.5,7.1,22.3,2.1,2004
+region_name,Central,69.3,10.7,18.8,1.2,1134
+region_name,North,72.0,2.4,19.8,5.8,310
+region_name,South,71.3,3.9,23.5,1.4,1319

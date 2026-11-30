@@ -1,0 +1,7 @@
+# Raw IHPS microdata is distributed by the World Bank Microdata Library under its own
+# terms of use; do not commit it. See data/README.md for how to obtain it.
+data/raw/
+data/processed/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

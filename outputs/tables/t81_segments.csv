@@ -1,0 +1,7 @@
+segment,households (national),% of households,% urban,% female head,% in top 2 asset quintiles,% charcoal,mean fuel-collection hrs/week,median cooking-fuel spend MK/month (buyers),n (unweighted)
+S0 Already clean,88636.7,1.8,85.9,14.4,100.0,0.0,0.0,17333.3,61.0
+"S1 Grid-connected, biomass cooking",648253.1,13.1,61.5,24.0,96.2,84.7,1.7,21666.7,456.0
+"S2 Grid nearby, not connected, buys fuel",518805.6,10.5,47.3,25.1,65.7,72.3,1.4,15166.7,378.0
+"S3 Off-grid, buys fuel",260618.2,5.3,7.8,16.9,38.3,43.2,3.3,17333.3,157.0
+"S4 Gathered biomass, grid in village",868055.5,17.6,10.1,31.1,27.3,0.0,5.6,5200.0,468.0
+"S5 Gathered biomass, no grid",2546508.6,51.6,0.7,29.1,22.8,0.0,4.6,6500.0,1243.0
