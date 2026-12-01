@@ -18,6 +18,7 @@ of the Fifth Integrated Household Panel Survey (IHPS5, 2024), designed to inform
 | `outputs/figures/`, `outputs/tables/` | Figures (PNG), tables (CSV) and `key_results.json` (every number quoted in the report) produced by the notebook |
 | `docs/archive/proposal/` | Earlier proposal drafts (superseded) |
 | `data/README.md` | How to obtain the IHPS microdata (not redistributed) |
+| `data/geo/` | Malawi district boundaries, Lake Malawi and neighbouring countries (Natural Earth, public domain) for the maps |
 
 ## Research questions
 
@@ -35,6 +36,21 @@ of the Fifth Integrated Household Panel Survey (IHPS5, 2024), designed to inform
 - Women and girls do **86%** of fuel-collection time, about 1 billion person-hours a year.
 - About **650,000 grid-connected households still cook with biomass**. Assuming an EPC uses 1 kWh/day, their median break-even tariff is about MK 700/kWh. Wherever the actual tariff is lower than that, e-cooking would cost them less to run than charcoal.
 - Benchmark: in the four cities surveyed by Chiumia, Tchereni & Chamdimba (2026), the IHPS5 puts the share of households mainly cooking with biomass at about 92% (CI 86–97%). Their study reports 82.8%; the gap is mostly a difference in definitions (main fuel vs fuel stacking). All references are checked against their DOI records (see the notebook, §10).
+
+## Government support areas (notebook §12)
+
+Four areas where public support can move households to clean cooking, each mapped by district
+(`outputs/figures/f12a_priority_indicator_maps.png`, `outputs/figures/f12b_priority_areas_map.png`):
+
+| Area | Where it leads | Why |
+|---|---|---|
+| A1 E-cooking where the grid exists | Cities (Mzuzu 78%, Blantyre 69%, Zomba 41%, Lilongwe 32% of households), Blantyre, Mzimba | ~648k grid-connected households cook with biomass; reliability and tariffs are the barrier |
+| A2 Last-mile connection | Chiradzulu, Thyolo, Nsanje, Machinga, Mangochi; Lilongwe City | ~1.39m households live where the grid runs but are unconnected; 77% cite the connection fee |
+| A3 Cleaner fuel markets off-grid | Dedza, Phalombe, Lilongwe district, Balaka | ~261k off-grid households buy fuel and spend ~10% of their cash budget on it |
+| A4 Improved stoves and time relief | Ntcheu, Kasungu, Mulanje, Ntchisi, Mchinji, Nkhotakota | ~3.4m households gather biomass; women and girls do 86% of the collection |
+
+District estimates are indicative (IHPS5 is not designed for district statistics): they are shrunk
+towards the national mean, and districts with small effective samples are hatched.
 
 ## Reproduce
 
