@@ -11,9 +11,9 @@ of the Fifth Integrated Household Panel Survey (IHPS5, 2024), designed to inform
 | Path | What it is |
 |---|---|
 | `docs/Okonkwo_eokonkwo_Final_Report.docx` (+ `.pdf`) | **Final project report** in IEEE conference format (two-column, numbered IEEE references) |
-| `docs/Okonkwo_eokonkwo_Final_Presentation.pptx` (+ `.pdf`) | **Final presentation**, 11 slides on the clean-cooking template, with speaker notes |
+| `docs/Okonkwo_eokonkwo_Final_Presentation.pptx` (+ `.pdf`) | **Final presentation**, 13 slides on the clean-cooking template, with speaker notes |
 | `docs/methodology plan.md` | Detailed methodology plan: variables, estimators, assumptions and tests, limitations, ethics |
-| `notebooks/cooking_access_analysis.ipynb` | Full executed analysis (data audit → validation → RQ1–RQ4 → synthesis) |
+| `notebooks/cooking_access_analysis.ipynb` | Full executed analysis: §0–3 data build and validation · §4–8 RQ1–RQ4 · §9 government support areas and maps · §10 summary · §11 exports · §12 references |
 | `src/survey_utils.py` | Design-based estimators: linearised SEs, domain estimation, weighted quantiles, concentration index, ICC |
 | `outputs/figures/`, `outputs/tables/` | Figures (PNG), tables (CSV) and `key_results.json` (every number quoted in the report) produced by the notebook |
 | `docs/archive/proposal/` | Earlier proposal drafts (superseded) |
@@ -37,7 +37,7 @@ of the Fifth Integrated Household Panel Survey (IHPS5, 2024), designed to inform
 - About **650,000 grid-connected households still cook with biomass**. Assuming an EPC uses 1 kWh/day, their median break-even tariff is about MK 700/kWh. Wherever the actual tariff is lower than that, e-cooking would cost them less to run than charcoal.
 - Benchmark: in the four cities surveyed by Chiumia, Tchereni & Chamdimba (2026), the IHPS5 puts the share of households mainly cooking with biomass at about 92% (CI 86–97%). Their study reports 82.8%; the gap is mostly a difference in definitions (main fuel vs fuel stacking). All references are checked against their DOI records (see the notebook, §10).
 
-## Government support areas (notebook §12)
+## Government support areas (notebook §9)
 
 Four areas where public support can move households to clean cooking, each mapped by district
 (`outputs/figures/f12a_priority_indicator_maps.png`, `outputs/figures/f12b_priority_areas_map.png`):

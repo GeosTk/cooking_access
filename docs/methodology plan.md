@@ -210,6 +210,19 @@ missing important non-linear structure. Permutation importance (20 repeats) rank
   that would save at each tariff from MK 25 to MK 800/kWh, which does not depend on any one assumed tariff.
   The ESCOM/MERA tariff in force is checked separately.
 
+### Step 8c. Government support areas and district maps (notebook §9)
+- Define four support areas from the segments: **A1** grid-connected biomass users (S1), **A2** grid in the village but
+  not connected (S2+S4), **A3** off-grid fuel buyers (S3), **A4** off-grid households that gather fuel (S5); the A4
+  indicator map uses weekly collection hours.
+- District estimates use empirical-Bayes shrinkage towards the national mean, because districts have 6–483 sample
+  households and Likoma has none:
+
+  $$\tilde p_d = \frac{n_{eff,d}\,\hat p_d + k\,\bar p}{n_{eff,d}+k}, \qquad n_{eff,d} = \frac{(\sum_{i\in d} w_i)^2}{\sum_{i\in d} w_i^2}, \qquad k = 20 .$$
+- Comparative need is measured by the location quotient $LQ_{d,a} = \tilde p_{d,a} / \bar p_a$. Each district is mapped
+  to the area with the highest LQ, districts with $n_{eff} < 20$ are hatched, and the four cities are estimated
+  separately as sampling domains.
+- Boundaries: Natural Earth 1:10m (public domain), with the Karonga label corrected (`data/geo/README.md`).
+
 ### Step 8b. Benchmarking against recent literature
 - Recompute the IHPS estimate for the same four cities surveyed by Chiumia, Tchereni & Chamdimba (2026)
   (district codes 107, 210, 314, 315) with a design-based CI, and compare it with their 82.8% biomass figure.
