@@ -10,8 +10,8 @@ of the Fifth Integrated Household Panel Survey (IHPS5, 2024), designed to inform
 
 | Path | What it is |
 |---|---|
-| `docs/Okonkwo_eokonkwo_Final_Report.docx` (+ `.pdf`) | **Final project report** in IEEE conference format (two-column, numbered IEEE references) |
-| `docs/Okonkwo_eokonkwo_Final_Presentation.pptx` (+ `.pdf`) | **Final presentation**, 13 slides on the clean-cooking template, with speaker notes |
+| `docs/eokonkwo_Final_Report.docx` (+ `.pdf`) | **Final project report** (IEEE format, 11 pages): problem, data preparation, methods with tested assumptions, results, stakeholders, limitations, objectives revisited, AI use statement, appendices |
+| `docs/eokonkwo_Final_Presentation.pptx` (+ `.pdf`) | **Final presentation**, 13 slides on the clean-cooking template, with speaker notes |
 | `docs/methodology plan.md` | Detailed methodology plan: variables, estimators, assumptions and tests, limitations, ethics |
 | `notebooks/cooking_access_analysis.ipynb` | Full executed analysis: §0–3 data build and validation · §4–8 RQ1–RQ4 · §9 government support areas and maps · §10 summary · §11 exports · §12 references |
 | `src/survey_utils.py` | Design-based estimators: linearised SEs, domain estimation, weighted quantiles, concentration index, ICC |
@@ -51,6 +51,12 @@ Four areas where public support can move households to clean cooking, each mappe
 
 District estimates are indicative (IHPS5 is not designed for district statistics): they are shrunk
 towards the national mean, and districts with small effective samples are hatched.
+
+## Course submission
+
+`submission/` (not committed, because it contains licensed microdata) holds `eokonkwo_Final_Report.pdf`/`.docx` and
+`eokonkwo_Final_Code.zip`. The zip contains the notebook, `src/`, the full IHPS5 CSV release, the boundary files and
+`requirements.txt`. It was tested to run top to bottom from a freshly unzipped copy.
 
 ## Reproduce
 

@@ -5,3 +5,6 @@ data/processed/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Course submission bundle (contains licensed microdata) - not committed
+submission/
